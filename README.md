@@ -1,6 +1,8 @@
 # Country Investment Analysis Agent
 
 A Generative AI-powered multi-agent system that automatically generates comprehensive Country Investment Analysis Reports. The system retrieves data from multiple trusted public sources, validates and cross-references the information, and synthesizes it into a professional investment brief.
+<img width="1656" height="722" alt="arch" src="https://github.com/user-attachments/assets/efb3a113-5d33-4662-ac0a-36366c4ae20f" />
+
 
 ## Overview
 
